@@ -1,0 +1,1 @@
+_TODO: Présenter les bases de Linux et les commandes fondamentales du terminal_
