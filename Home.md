@@ -4,6 +4,7 @@ Vous y trouverez plusieurs pages contenant des ressources utiles en cybersécuri
 
 ### 🧑‍💻 Ressources pour TryHackMe
 * [Se lancer dans sa première room TryHackMe](https://github.com/CyberMines-Nancy/SEANCES/wiki/Se-lancer-dans-sa-première-room-TryHackMe)
+* [Rooms TryHackMe](https://github.com/CyberMines-Nancy/SEANCES/wiki/Rooms-TryHackMe) (liste non-exhaustive de rooms intéressantes)
 
 ### 🖥️ Sites internet utiles
 * [Ressources utiles](https://github.com/CyberMines-Nancy/SEANCES/wiki/ressources-utiles)
