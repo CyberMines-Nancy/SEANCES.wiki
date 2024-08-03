@@ -2,6 +2,9 @@
 
 Vous y trouverez plusieurs pages contenant des ressources utiles en cybersécurité, des listes de rooms TryHackMe intéressantes, des cheatsheets de commandes, etc.
 
+### 🧑‍💻 Ressources pour TryHackMe
+* [Ressources utiles](https://github.com/CyberMines-Nancy/SEANCES/wiki/ressources-utiles)
+
 ### 🖥️ Sites internet utiles
 * [Ressources utiles](https://github.com/CyberMines-Nancy/SEANCES/wiki/ressources-utiles)
 
