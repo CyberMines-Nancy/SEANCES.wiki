@@ -1,6 +1,6 @@
 Ce document est un simple résumé du début de la room TryHackMe [Nmap](https://tryhackme.com/r/room/furthernmap).
 
-# Qu'est-ce que la commande Nmap ?
+# Qu'est-ce que l'outil Nmap ?
 
 Avant de pénétrer ou d'attaquer un système, un hacker doit analyser le "paysage" de la cible. En d'autres termes, il doit identifier les services actifs sur celle-ci. Pour ce faire, il utilise des outils de scan de réseau, parmi lesquels Nmap (Network Mapper) est l'un des plus populaires et puissants.
 
