@@ -41,3 +41,17 @@ Ce scan a pour principal avantage d'être relativement furtif. En renvoyant le f
 
 > [!NOTE] 
 > Par défaut, si les permissions sudo sont obtenues, Nmap effectue un scan SYN.
+
+## Scan UDP
+Pour effectuer un scan UDP, on utilise l'option `-sU`.
+
+Les connexions UDP n'utilisent pas le principe du "three-way handshake". En fait, les connexions UDP envoient des paquets vers un port cible en espérant qu'ils parviennent à destination. 
+
+> [!NOTE] 
+> Pour plus d'informations sur les connexions TCP et UDP, nous vous conseillons la [room TryHackMe nommée Introductory Networking](https://tryhackme.com/r/room/introtonetworking).
+
+Lorsqu'un paquet est envoyé à un port UDP ouvert, il ne devrait pas y avoir de réponse. Lorsque cela se produit, Nmap se réfère au port comme étant `ouvert|filtré`. En d'autres termes, il suspecte que le port est ouvert, mais qu'il pourrait être protégé par un pare-feu. Lorsqu'un paquet est envoyé à un port UDP fermé, la cible doit répondre par un paquet ICMP (ping) contenant un message indiquant que le port est inaccessible. Cela identifie clairement les ports fermés, que Nmap marque comme tels et passe à autre chose.
+
+> [!IMPORTANT] 
+> Le scan UDP est souvent plus lent et moins fiable que le scan TCP ou SYN, en raison de la nature non connectée du protocole UDP et des limitations dans la réponse des cibles. C'est pourquoi il est généralement conseillé de lancer un scan Nmap avec l'option `--top-ports <nombre>` activée pour scanner les <nombre> ports les plus utilisés.
+
