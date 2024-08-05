@@ -1,4 +1,4 @@
-Ce document est un simple résumé du début de la [room TryHackMe Nmap](https://tryhackme.com/r/room/furthernmap).
+Ce document est un simple résumé du début de la room TryHackMe [Nmap](https://tryhackme.com/r/room/furthernmap).
 
 # Qu'est-ce que la commande Nmap ?
 
@@ -48,7 +48,7 @@ Pour effectuer un scan UDP, on utilise l'option `-sU`.
 Les connexions UDP n'utilisent pas le principe du "three-way handshake". En fait, les connexions UDP envoient des paquets vers un port cible en espérant qu'ils parviennent à destination. 
 
 > [!NOTE] 
-> Pour plus d'informations sur les connexions TCP et UDP, nous vous conseillons la [room TryHackMe nommée Introductory Networking](https://tryhackme.com/r/room/introtonetworking).
+> Pour plus d'informations sur les connexions TCP et UDP, nous vous conseillons la room TryHackMe [Introductory Networking](https://tryhackme.com/r/room/introtonetworking).
 
 Lorsqu'un paquet est envoyé à un port UDP ouvert, il ne devrait pas y avoir de réponse. Lorsque cela se produit, Nmap se réfère au port comme étant `ouvert|filtré`. En d'autres termes, il suspecte que le port est ouvert, mais qu'il pourrait être protégé par un pare-feu. Lorsqu'un paquet est envoyé à un port UDP fermé, la cible doit répondre par un paquet ICMP (ping) contenant un message indiquant que le port est inaccessible. Cela identifie clairement les ports fermés, que Nmap marque comme tels et passe à autre chose.
 
