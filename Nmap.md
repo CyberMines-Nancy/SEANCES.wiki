@@ -55,6 +55,6 @@ Lorsqu'un paquet est envoyé à un port UDP ouvert, il ne devrait pas y avoir de
 > [!IMPORTANT] 
 > Le scan UDP est souvent plus lent et moins fiable que le scan TCP ou SYN, en raison de la nature non connectée du protocole UDP et des limitations dans la réponse des cibles. C'est pourquoi il est généralement conseillé de lancer un scan Nmap avec l'option `--top-ports <nombre>` activée pour scanner les <nombre> ports les plus utilisés.
 
-# Room conseillés
+# Rooms conseillés
 
 [TODO]
