@@ -1,5 +1,3 @@
-![0*GJqVesB1TRqlSj_e](https://github.com/user-attachments/assets/3a08e10e-1fee-4738-a83e-a1679e0f8f97)
-
 [John the Ripper](https://www.openwall.com/john/) est un logiciel open-source de cassage de mots de passe.
 
 L'un de ses avantages est qu'il inclut l'autodétection des fonctions de hachage utilisées (MD5, Blowfish, Kerberos, etc.).
