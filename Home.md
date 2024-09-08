@@ -14,4 +14,5 @@ Vous y trouverez plusieurs pages contenant des ressources utiles en cybersécuri
 
 ### 🛠️ Outils à utiliser depuis un shell
 * [Nmap](https://github.com/CyberMines-Nancy/SEANCES/wiki/Nmap) (scanner de ports)
+* [Hydra]((https://github.com/CyberMines-Nancy/SEANCES/wiki/hydra) (online bruteforce)
 * [John the Ripper](https://github.com/CyberMines-Nancy/SEANCES/wiki/John-the-Ripper) (password cracker)
