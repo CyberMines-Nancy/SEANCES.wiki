@@ -13,7 +13,7 @@ Loin d'être exhaustive, cette liste présente les commandes (terminal Unix) les
 - `mkdir "nom_de_dossier"` : permet de créer un dossier dans le dossier courant
 - `cp fichier1 dossier` : copie "fichier1" dans "dossier" 
 > [!TIP]
-> Il est possible de copier davantage de fichiers d'un coup avec cp fichier1 fichier2 ... fichierN dossier
+> Il est possible de copier davantage de fichiers d'un coup avec `cp fichier1 fichier2 ... fichierN dossier`
 - `ls` : (listing) affiche l’ensemble des fichiers et/ou dossiers contenu dans le dossier courant
 > [!TIP]
 > Utiliser le flag `-a`, pour afficher même les fichiers et dossiers cachés.
