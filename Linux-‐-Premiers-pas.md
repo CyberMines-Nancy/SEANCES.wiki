@@ -1,6 +1,6 @@
 # Linux
 
-# Le terminal
+## Le terminal
 Loin d'être exhaustive, cette liste présente les commandes (terminal Unix) les plus utiles.
 - `whoami` : affiche l’id de l’utilisateur
 - `cd <dossier>` : (change directory) ouvre le sous-dossier <dossier>
@@ -17,3 +17,7 @@ Loin d'être exhaustive, cette liste présente les commandes (terminal Unix) les
 - `ls` : (listing) affiche l’ensemble des fichiers et/ou dossiers contenu dans le dossier courant
 > [!TIP]
 > Utiliser le flag `-a`, pour afficher même les fichiers et dossiers cachés.
+
+## Histoire de Linux
+Linux a été développé par Linus Torvalds en 1991 et désigne originalement le noyau constituant le système d'exploitation GNU/Linux. Un noyau est un programme qui gère les [ressources](https://fr.wikipedia.org/wiki/Ressource_(informatique)) de l’[ordinateur](https://fr.wikipedia.org/wiki/Ordinateur) et permet aux différents composants — [matériels](https://fr.wikipedia.org/wiki/Mat%C3%A9riel_informatique) et [logiciels](https://fr.wikipedia.org/wiki/Logiciel) — de communiquer entre eux. GNU (GNU is not UNIX) désigne quant à lui l'ensemble des programmes permettant d'interagir avec le noyau (cat, ls, cd...). 
+
