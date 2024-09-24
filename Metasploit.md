@@ -23,4 +23,4 @@ Lançons ensuite la commande ```info``` pour voir les arguments nécessaires à 
 
 ![image](https://github.com/user-attachments/assets/09a58b48-8d12-40fd-9fed-ea8a7faa46c2)
 
-D'après la suite de la room, on cherche à casser le mot de passe de seina, donc on fait la commande ```set USER seina```
+D'après la suite de la room, on cherche à casser le mot de passe de seina, donc on fait la commande ```set USER seina```, de même on doit mettre à jour le fichier de mot de passe pour utiliser l'exploit : ```set PASS_FILE password.txt``` (en supposant que votre liste de password s'appelle password.txt). Enfin, on doit donner à l'exploit la cible de l'attaque, on met donc à jour l'argument RHOSTS avec la commande ```set RHOSTS 10.10.43.1``` (en remplaçant l'IP précédente par celle à attaquer).
