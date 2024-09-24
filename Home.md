@@ -18,3 +18,5 @@ Vous y trouverez plusieurs pages contenant des ressources utiles en cybersécuri
 * [Nmap](https://github.com/CyberMines-Nancy/SEANCES/wiki/Nmap) (scanner de ports)
 * [Hydra](https://github.com/CyberMines-Nancy/SEANCES/wiki/hydra) (bruteforce)
 * [John the Ripper](https://github.com/CyberMines-Nancy/SEANCES/wiki/John-the-Ripper) (password cracker)
+* [Metasploit](https://github.com/CyberMines-Nancy/SEANCES/wiki/Metasploit) (penetration software)
+* [Netcat](https://github.com/CyberMines-Nancy/SEANCES/wiki/Metasploit) (utilitaire de connexions réseaux)
