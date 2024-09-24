@@ -19,4 +19,4 @@ Vous y trouverez plusieurs pages contenant des ressources utiles en cybersécuri
 * [Hydra](https://github.com/CyberMines-Nancy/SEANCES/wiki/hydra) (bruteforce)
 * [John the Ripper](https://github.com/CyberMines-Nancy/SEANCES/wiki/John-the-Ripper) (password cracker)
 * [Metasploit](https://github.com/CyberMines-Nancy/SEANCES/wiki/Metasploit) (penetration software)
-* [Netcat](https://github.com/CyberMines-Nancy/SEANCES/wiki/Metasploit) (utilitaire de connexions réseaux)
+* [Netcat](https://github.com/CyberMines-Nancy/SEANCES/wiki/Netcat) (utilitaire de connexions réseaux)
