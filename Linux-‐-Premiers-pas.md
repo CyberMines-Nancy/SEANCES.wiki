@@ -20,8 +20,8 @@ Loin d'être exhaustive, cette liste présente les commandes (terminal Unix) les
 - `id` : permet de voir à quel groupe appartient l'utilisateur
 - `find` : permet à l'aide d'expression régulière de chercher des fichiers
 > [!TIP]
-> Pour rechercher des fichiers avec un certain type de nom (par exemple finissant pas "js", on peut utiliser la commande `find -L /var/www -name "*.js"`
-> Pour rechercher les fichiers appartenant au groupe "user", on peut utiliser la commande : `find / -group users -type f 2>/dev/null`
+> * Pour rechercher des fichiers avec un certain type de nom (par exemple finissant pas "js", on peut utiliser la commande `find -L /var/www -name "*.js"`
+> * Pour rechercher les fichiers appartenant au groupe "user", on peut utiliser la commande : `find / -group users -type f 2>/dev/null`
 
 ## Histoire de Linux
 Linux a été développé par Linus Torvalds en 1991 et désigne originalement le noyau constituant le système d'exploitation GNU/Linux. Un noyau est un programme qui gère les [ressources](https://fr.wikipedia.org/wiki/Ressource_(informatique)) de l’[ordinateur](https://fr.wikipedia.org/wiki/Ordinateur) et permet aux différents composants — [matériels](https://fr.wikipedia.org/wiki/Mat%C3%A9riel_informatique) et [logiciels](https://fr.wikipedia.org/wiki/Logiciel) — de communiquer entre eux. GNU (GNU is not UNIX) désigne quant à lui l'ensemble des programmes permettant d'interagir avec le noyau (cat, ls, cd...). 
