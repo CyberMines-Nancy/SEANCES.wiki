@@ -8,3 +8,4 @@ Quelques ressources web utiles en cybersécurité:
 - [Virus Total](https://www.virustotal.com/gui/home/search): Outil collaboratif qui permet d'obtenir la réputation d'un lien, d'un fichier, d'une adresse IP, etc.
 - [OpenVPN](https://openvpn.net/): Client/Serveur VPN pouvant être installé sur un serveur personnel (utilisé par TryHackMe)
 - [Tor Browser](https://www.torproject.org/download/) Navigateur permettant l'accès au réseau Tor (réseau anynonyme avec routage en Onion). Utile pour accéder des sites généralement bloqués par les FAI (fournisseurs d'accès à Internet) comme Sci-Hub, des sites de torrents... 
+- [SecLists](https://github.com/danielmiessler/SecLists): Repo github contenant la plupart des wordlists 
